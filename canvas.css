@@ -4,7 +4,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background: linear-gradient(to bottom, #03d044, #000000);
+   background: linear-gradient(to bottom, #ff039a, #eeeeee);
     font-family: 'Orbitron', monospace;
   color:linear-gradient(to bottom, #000000, #ffffff);
 }
